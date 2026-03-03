@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مملكة الأفعال</title>
+<style>
+body {
+    margin:0;
+    font-family: Arial;
+    background: linear-gradient(135deg,#5e60ce,#6930c3,#7400b8);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    text-align:center;
+    color:white;
+}
+.container {
+    padding:20px;
+    width:90%;
+    max-width:400px;
+}
+h1 {
+    font-size:28px;
+}
+p {
+    font-size:16px;
+    line-height:1.6;
+}
+button {
+    width:100%;
+    padding:15px;
+    font-size:18px;
+    background:#3a0ca3;
+    color:white;
+    border:none;
+    border-radius:12px;
+    margin-top:20px;
+}
+</style>
+</head>
+<body>
+<div class="container">
+<h1>مملكة الأفعال</h1>
+<p>اختر نوع الفعل الصحيح.</p>
+<p>اضغط على الفعل ثم اختر ماضي أو مضارع أو أمر.</p>
+<button onclick="startGame()">ابدأ</button>
+</div>
+
+<script>
+function startGame(){
+    window.location.href="game.html";
+}
+</script>
+</body>
+</html>
